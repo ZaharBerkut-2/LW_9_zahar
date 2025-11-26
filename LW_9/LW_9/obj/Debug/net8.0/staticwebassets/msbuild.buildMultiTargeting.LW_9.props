@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\LW_9.props" />
+</Project>
